@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AI Resume Analyzer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="container">
+
+  <!-- HERO SECTION -->
+
+  <div class="layout">
+
+```
+<div class="hero">
+  <h1>AI Resume Analyzer</h1>
+  <p>Upload your resume and instantly detect skills using AI.</p>
+</div>
+
+<!-- UPLOAD CARD -->
+
+<div class="upload-card">
+
+  <form id="upload-form">
+
+    <label class="upload-area">
+
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+        <path d="M12 16V4M12 4L7 9M12 4L17 9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <rect x="4" y="16" width="16" height="4" rx="2" stroke="currentColor" stroke-width="2"/>
+      </svg>
+
+      <span>Drag & Drop Resume PDF</span>
+      <small>or click to browse</small>
+
+      <input type="file" id="resume" accept="application/pdf">
+
+    </label>
+
+    <button type="submit" id="submit" disabled>
+      Analyze Resume
+    </button>
+
+  </form>
+
+</div>
+```
+
+  </div>
+
+  <!-- STATUS MESSAGE -->
+
+  <div id="status" class="status"></div>
+
+  <!-- RESULTS SECTION -->
+
+  <section id="results" class="results" hidden>
+
+```
+<h2>Analysis Results</h2>
+
+<div class="result-grid">
+
+  <!-- SKILLS PANEL -->
+
+  <div class="panel">
+
+    <h3>Detected Skills</h3>
+
+    <div id="skills" class="skills-container"></div>
+
+  </div>
+
+  <!-- TEXT PANEL -->
+
+  <div class="panel">
+
+    <h3>Extracted Resume Text</h3>
+
+    <pre id="text"></pre>
+
+  </div>
+
+</div>
+```
+
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
